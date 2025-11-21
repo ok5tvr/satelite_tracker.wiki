@@ -1,5 +1,3 @@
-# SAT Tracker – User Guide (EN)
-
 ## 1. Accessing the Device
 
 ### STA Mode (Normal Operation)
